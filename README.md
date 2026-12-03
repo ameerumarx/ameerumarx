@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Ameer Umar 👋
+# Hi, I'm Muhammad Ameer Umar
 
 **Agricultural Engineer · MSc student at the University of Agriculture, Faisalabad (UAF)**
 
