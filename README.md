@@ -6,12 +6,12 @@ I work on **satellite-based water management**: using remote sensing, GIS and Py
 
 ---
 
-### 🔭 Research
+### Research
 
 - **Fractional Snow Cover (FSC), Upper Indus Basin:** snow-cover analysis with Google Earth Engine. BSc final-year project, supervised by Dr Kashif Mehmood (Dept. of Irrigation & Drainage, UAF)
-- 🎤 4 abstracts presented at international conferences
+- 4 abstracts presented at international conferences
 
-### 🛠️ Toolkit
+### Toolkit
 
 | Area | Tools |
 |---|---|
@@ -20,21 +20,21 @@ I work on **satellite-based water management**: using remote sensing, GIS and Py
 | Hydrology & Irrigation | CROPWAT · CLIMWAT · Groundwater Vistas · HEIS design |
 | Programming | Python (currently learning ML for water applications) |
 
-### 💼 Experience
+### Experience
 
 - **Agricultural Engineer Intern**, Supreme Agri Implements (Aug 2025 – Aug 2026)
 - **HEIS Intern**, Jaffer Brothers (Pvt) Limited
 - **Committee Lead (35+ members)**, Society of Engineers and Technologists, UAF
 
-### 🎓 Education
+### Education
 
 - MSc Agricultural Engineering, UAF (2026 – present)
 - BSc Agricultural Engineering, UAF (2021 – 2025)
 
-### 🌐 Languages
+### Languages
 
 English · Urdu · Punjabi
 
 ---
 
-⚡ *Turning satellite pixels into better water decisions.*
+*Turning satellite pixels into better water decisions.*
